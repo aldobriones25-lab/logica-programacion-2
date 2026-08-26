@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Conversión de Temperatura</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-light">
+    <div class="container mt-5">
+      <div class="card shadow">
+        <div class="card-header bg-primary text-white">
+          <h2 class="mb-0">Conversión de Temperatura</h2>
+        </div>
+        <div class="card-body">
+          <form
+            onsubmit="
+              event.preventDefault();
+              convertir();
+            "
+            class="row g-3"
+          >
+            <div class="col-md-6">
+              <label for="celsius" class="form-label"
+                >Introduce la temperatura en °C:</label
+              >
+              <input
+                type="text"
+                id="celsius"
+                class="form-control"
+                placeholder="Ejemplo: 25"
+              />
+            </div>
+            <div class="col-md-6 d-flex align-items-end">
+              <button type="submit" class="btn btn-success w-100">
+                Convertir
+              </button>
+            </div>
+          </form>
+
+          <div class="mt-4">
+            <p id="resultado" class="fw-bold text-primary"></p>
+            <p id="error" class="text-danger"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS (opcional, para componentes interactivos) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Archivo JS externo -->
+    <script src="app.js"></script>
+  </body>
+</html>
